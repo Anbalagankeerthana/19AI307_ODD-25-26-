@@ -22,8 +22,8 @@ To write a Java program to compute the power of a number using the Math.pow() fu
  ```
 /*
 Program to implement a Strings and Math Function using Java
-Developed by: 
-RegisterNumber:  
+Developed by: Keerthana A
+RegisterNumber: 212224220046  
 */
 ```
 
