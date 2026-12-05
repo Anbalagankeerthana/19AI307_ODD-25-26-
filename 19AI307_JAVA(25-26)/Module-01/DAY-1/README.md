@@ -25,11 +25,6 @@ Displays the result of each operation in a separate line with a clear message.
 Aim: To write a Java program that reads two integer numbers from the user and performs basic arithmetic operations such as addition, subtraction, multiplication, division, and modulus, and displays the results.
 
 ## ALGORITHM :
-1.	
-2.
-3.
-4.
-5.
 
 1. Start the program.
 2. Create an object of the Scanner class to take input from the user.
@@ -46,8 +41,8 @@ Aim: To write a Java program that reads two integer numbers from the user and pe
  ```
 /*
 Program to implement variables and Operators using Java
-Developed by: 
-RegisterNumber:  
+Developed by: Keerthana A
+RegisterNumber:  212224220046
 */
 ```
 
