@@ -26,8 +26,8 @@ To write a Java program that finds the index position of a specified element fro
  ```
 /*
 Program to implement a Array concept using Java
-Developed by: 
-RegisterNumber:  
+Developed by: Keerthana A
+RegisterNumber: 212224220046 
 */
 ```
 
