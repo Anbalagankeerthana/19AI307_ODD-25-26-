@@ -23,8 +23,8 @@ To write a Java program using looping statements to print a right-angled triangl
  ```
 /*
 Program to implement a Looping Statement using Java
-Developed by: 
-RegisterNumber:  
+Developed by: Keerthana A
+RegisterNumber: 212224220046
 */
 ```
 
